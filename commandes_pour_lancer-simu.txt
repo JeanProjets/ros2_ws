@@ -1,0 +1,7 @@
+Run le serveur dans un terminal:
+
+ros2 launch crazyflie launch.py backend:=sim teleop:=False gui:=False mocap:=False rviz:=True
+
+Run un scenario dans un autre terminal:
+ros2 run crazyflie_examples hackathon_scenario_1
+
